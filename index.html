@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>차효인 | Portfolio</title>
+  <meta name="description" content="Product Designer & Frontend Developer Portfolio">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-content">
+      <a href="#" class="logo" id="logo">Portfolio.</a>
+      <nav class="nav-tabs" id="nav-tabs">
+        <a href="#about" class="nav-tab active" data-target="about">About</a>
+        <a href="#project" class="nav-tab" data-target="project">Project</a>
+        <a href="#blog" class="nav-tab" data-target="blog">Blog</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content container" id="main-content">
+    
+    <!-- About View -->
+    <section id="view-about" class="view-section active reading-container">
+      <div id="about-content" class="markdown-body"></div>
+      
+      <!-- Career moved inside About -->
+      <h2 class="text-heading-lg" style="margin-top: 64px; margin-bottom: 32px;">Career</h2>
+      <div id="career-content"></div>
+    </section>
+
+    <!-- Project View -->
+    <section id="view-project" class="view-section">
+      <h2 class="text-heading-lg" style="margin-bottom: 32px;">Projects</h2>
+      <div id="project-content" class="grid-3"></div>
+    </section>
+
+    <!-- Single Project View -->
+    <section id="view-project-detail" class="view-section reading-container">
+      <a href="#project" class="btn btn-ghost" style="margin-bottom: 24px; display: inline-flex; align-items: center; gap: 4px; padding-left: 0;">← 프로젝트 목록으로 돌아가기</a>
+      <div id="project-detail-content"></div>
+    </section>
+
+    <!-- Blog View -->
+    <section id="view-blog" class="view-section reading-container">
+      <h2 class="text-heading-lg" style="margin-bottom: 32px;">Blog</h2>
+      <div id="blog-content" style="display: flex; flex-direction: column; gap: 24px;"></div>
+    </section>
+
+    <!-- Single Post View -->
+    <section id="view-post" class="view-section reading-container">
+      <a href="#blog" class="btn btn-ghost" style="margin-bottom: 24px; display: inline-flex; align-items: center; gap: 4px; padding-left: 0;">← 목록으로 돌아가기</a>
+      <div id="post-content"></div>
+    </section>
+
+  </main>
+
+  <script src="content.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
